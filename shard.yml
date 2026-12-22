@@ -1,0 +1,10 @@
+name: ara3872
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Study Practice Trainer — hands-on accessible study trainer with progressive exercises and immediate feedback (ARA 3872, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3872:
+    main: src/main.cr
